@@ -359,3 +359,20 @@ a.card:hover::after{transform:scaleX(1)}
 .foot .brand img{height:76px}
 @media(max-width:1100px){.nav{inset:82px 0 auto 0;max-height:calc(100dvh - 82px)}}
 @media(max-width:600px){.top .wrap{min-height:72px}.top .brand img{height:54px}.nav{inset:72px 0 auto 0;max-height:calc(100dvh - 72px)}}
+/* technology: speed comparison + visibility */
+.speed{padding:clamp(22px,3vw,34px);gap:14px}
+.speed h3{font-size:19px;margin-bottom:8px}
+.sp-row{display:grid;grid-template-columns:minmax(0,1fr) 56px;grid-template-areas:"l l" "t v";gap:8px 12px;align-items:center}
+.sp-row span{grid-area:l;font-weight:600;font-size:15px}
+.sp-track{grid-area:t;height:26px;border-radius:8px;background:var(--bg2);overflow:hidden}
+.sp-track i{display:block;height:100%;border-radius:8px}
+.sp-man{width:100%;background:repeating-linear-gradient(135deg,#9fb3cc 0 10px,#b7c7da 10px 20px)}
+.sp-auto{width:33.3%;background:linear-gradient(90deg,#10509a,#7ec521);animation:grow 1.6s ease-out both}
+@keyframes grow{from{width:0}to{width:33.3%}}
+.sp-row b{grid-area:v;font:700 20px/1 Sora,sans-serif;text-align:right;white-space:nowrap}
+.sp-note{display:flex;gap:10px;align-items:center;margin:8px 0 0!important;padding:14px 16px;border-radius:12px;background:color-mix(in srgb,#7ec521 14%,var(--card));color:var(--ink)!important;font-weight:600}
+.sp-note svg{color:var(--green);flex:none}
+.vis{display:flex;gap:14px;align-items:flex-start}
+.vis .ico{margin:0;flex:none;width:46px;height:46px}
+.vis h3{font-size:17px;margin-bottom:4px}
+.vis p{color:var(--mute);margin:0;font-size:15.5px}
