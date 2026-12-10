@@ -353,3 +353,9 @@ a.card:hover::after{transform:scaleX(1)}
 .jp-foot{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .jp-foot span{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:600;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.14);color:#fff}
 @media(max-width:900px){.claim{min-height:420px}}
+/* logo sizing for Imaginea's ring logo (300x114) */
+.top .wrap{min-height:82px}
+.top .brand img{height:64px}
+.foot .brand img{height:76px}
+@media(max-width:1100px){.nav{inset:82px 0 auto 0;max-height:calc(100dvh - 82px)}}
+@media(max-width:600px){.top .wrap{min-height:72px}.top .brand img{height:54px}.nav{inset:72px 0 auto 0;max-height:calc(100dvh - 72px)}}
